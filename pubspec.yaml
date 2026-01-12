@@ -1,6 +1,6 @@
 name: imdumb_dependencies
 description: "A new Flutter package project."
-version: 0.0.1
+version: 1.0.1
 
 environment:
   sdk: ^3.9.2
@@ -25,6 +25,7 @@ dependencies:
   google_fonts: ^7.0.0
   flutter_rating_bar: ^4.0.1
   overlay_support: ^2.1.0
+  package_info_plus: ^9.0.0
 
 dev_dependencies:
   flutter_test:

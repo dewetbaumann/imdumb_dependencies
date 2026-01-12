@@ -14,3 +14,4 @@ export 'package:dartz/dartz.dart';
 export 'package:google_fonts/google_fonts.dart';
 export 'package:flutter_rating_bar/flutter_rating_bar.dart';
 export 'package:overlay_support/overlay_support.dart';
+export 'package:package_info_plus/package_info_plus.dart';
